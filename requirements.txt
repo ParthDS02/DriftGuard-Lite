@@ -1,0 +1,33 @@
+# Core ML
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+imbalanced-learn>=0.11.0
+scipy>=1.8.0
+
+# MLOps
+mlflow>=2.9.0
+alibi-detect>=0.11.0
+
+# LangGraph multi-agent
+langgraph>=0.0.25
+langchain-core>=0.1.0
+
+# API
+fastapi>=0.108.0
+uvicorn[standard]>=0.25.0
+pydantic>=2.5.0
+
+# Alerts (using requests instead of whatsapp-python)
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Testing (optional)
+pytest>=7.4.0
+httpx>=0.26.0
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.17.0
+
+python-multipart
