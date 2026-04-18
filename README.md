@@ -442,7 +442,6 @@ python model/train.py
 ## 📞 Contact & Links
 
 **Created by:** Parth B Mistry  
-**Email:** parthmistry221@gmail.com  
 **LinkedIn:** [linkedin.com/in/parthbmistry](https://linkedin.com/in/parthbmistry)  
 **GitHub:** [github.com/parthbmistry](https://github.com/parthbmistry)
 
@@ -454,13 +453,6 @@ python model/train.py
 - **Inspired by:** Real-world ML production challenges
 - **Built with:** Love for MLOps and production ML systems
 
----
-
-## 📄 License
-
-MIT License - Free for personal and commercial use
-
----
 
 <div align="center">
 
